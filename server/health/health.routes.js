@@ -10,3 +10,4 @@ router.get('/dependencies', controller.dependencies);
 router.get('/version', controller.version);
 
 export default router;
+
