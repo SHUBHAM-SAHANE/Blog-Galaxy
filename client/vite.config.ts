@@ -49,12 +49,11 @@
         '@': path.resolve(__dirname, './src'),
       },
     },
-    build: {
-      target: 'esnext',
-      outDir: 'build',
-    },
+
     server: {
-      port: 3000,
-      open: true,
-    },
+    port: 3000,
+    strictPort: true, // Optional: if 3000 is busy, Vite will fail instead of trying 3001
+  },
+   
+
   });

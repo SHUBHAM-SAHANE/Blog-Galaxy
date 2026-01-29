@@ -98,7 +98,7 @@ export function ContactUs({ theme, toggleTheme, setCurrentPage }) {
                 icon: Phone,
                 title: 'Sales Inquiry',
                 description: 'Speak with our team',
-                contact: '+1 (555) 123-4567',
+                contact: '+91 88304-38869',
                 color: 'from-orange-500 to-red-500',
               },
             ].map((option, index) => (
@@ -171,7 +171,7 @@ export function ContactUs({ theme, toggleTheme, setCurrentPage }) {
                           value={formData.name}
                           onChange={handleChange}
                           className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
-                          placeholder="John Doe"
+                          placeholder="username"
                         />
                       </div>
                       <div>
@@ -186,7 +186,7 @@ export function ContactUs({ theme, toggleTheme, setCurrentPage }) {
                           value={formData.email}
                           onChange={handleChange}
                           className="w-full px-4 py-3 bg-gray-50 dark:bg-gray-900 border border-gray-300 dark:border-gray-700 rounded-xl text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
-                          placeholder="john@company.com"
+                          placeholder="example@company.com"
                         />
                       </div>
                     </div>
@@ -279,9 +279,9 @@ export function ContactUs({ theme, toggleTheme, setCurrentPage }) {
                   <div>
                     <h3 className="font-bold text-gray-900 dark:text-white mb-1">Office Location</h3>
                     <p className="text-sm text-gray-600 dark:text-gray-400">
-                      123 Innovation Drive<br />
-                      San Francisco, CA 94105<br />
-                      United States
+                      AP sinnar<br />
+                      Nashik, CA 94105<br />
+                      Maharashtra India
                     </p>
                   </div>
                 </div>

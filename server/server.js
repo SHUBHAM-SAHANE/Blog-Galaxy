@@ -8,6 +8,8 @@ import authRoutes from './routes/auth.route.js';
 import userRoutes from './routes/user.route.js';
 import healthRoutes from './health/health.routes.js';
 import metricsRoutes from './metrics/metrics.routes.js';
+import aiRoutes from './routes/ai.route.js'
+import seoRoutes from './routes/seo.route.js';
 
 import transporter, { verifySMTP } from "../server/config/nodemaler.js";
 
@@ -20,7 +22,8 @@ connectDB();
 // --- CORS ---
 const allowedOrigins = [
   'https://blog-galaxy.netlify.app',
-  'http://localhost:5173'
+  'http://localhost:3000',
+  'http://locahost:5173'
 ];
 app.use(cors({
   origin: function(origin, callback){
@@ -41,8 +44,9 @@ app.use('/', healthRoutes);
 app.use('/metrics', metricsRoutes);
 app.use('/api/v1/auth', authRoutes);
 app.use('/api/v1/user', userRoutes);
+app.use('/api/v1/ai', aiRoutes);
+app.use('/api/v1/seo', seoRoutes);
 
-verifySMTP();
 
 // --- Start ---
 app.listen(port, () => {
